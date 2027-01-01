@@ -55,6 +55,7 @@ React, Vite, Lucide React, CSS and Node.js built-in test runner.
 - [Project brief](docs/PROJECT_BRIEF.md)
 - [Pitch and judge Q&A](docs/PITCH_AND_DEMO.md)
 - [Manual testing checklist](docs/TESTING_CHECKLIST.md)
+- [Deployment instructions](docs/DEPLOYMENT.md)
 
 ## Project status
 
