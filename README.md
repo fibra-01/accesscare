@@ -50,6 +50,12 @@ npm run preview
 
 React, Vite, Lucide React, CSS and Node.js built-in test runner.
 
+## Hackathon materials
+
+- [Project brief](docs/PROJECT_BRIEF.md)
+- [Pitch and judge Q&A](docs/PITCH_AND_DEMO.md)
+- [Manual testing checklist](docs/TESTING_CHECKLIST.md)
+
 ## Project status
 
 This repository contains a functional front-end MVP. It is not a production healthcare service and must not be represented as one.
