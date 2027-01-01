@@ -11,7 +11,7 @@ The repository owner must enable GitHub Pages and select GitHub Actions as the b
 3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 4. Save if GitHub shows a Save button.
 
-This is a repository-owner setting and cannot be enabled by a normal code commit. Until it is enabled, the deployment workflow can build the site but GitHub will reject the deployment step.
+This is a repository-owner setting. Until it is enabled, the deployment workflow can build the site but GitHub will reject the deployment step.
 
 ## Automatic deployment
 
@@ -19,7 +19,7 @@ After Pages is enabled, every push to `main` runs `.github/workflows/deploy.yml`
 
 The expected project URL is:
 
-`https://fibra-01.github.io/accesscare/`
+`https://fibra-01.github.io/accesscare-rwanda/`
 
 Allow a short time for the first deployment. Check the **Actions** tab and the **github-pages** environment for the actual published URL and deployment result.
 
