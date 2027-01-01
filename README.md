@@ -1,25 +1,31 @@
 # AccessCare
 
-**Making healthcare accessible to everyone.**
+**Healthcare access, made clearer.**
 
-AccessCare is a community-powered healthcare accessibility prototype. It helps people explore sample facility information, understand which accessibility details are available, and report barriers that may make healthcare harder to access.
+AccessCare is a student-built prototype for making healthcare accessibility information easier to discover and improving how communities report access barriers. The current release is a front-end demonstration, not a live healthcare directory or reporting service.
 
-## MVP features
-- Responsive facility discovery with search and area filtering.
-- Facility detail views with explicit unverified-data warnings.
-- Community accessibility reports.
-- Assisted report categorization using transparent keyword rules (not a live AI model).
-- Local browser persistence for submitted demo reports.
-- Accessibility guidance for mobility, communication, language and information verification.
+## What works in this prototype
 
-## Data and safety
-- Facility listings and initial reports are illustrative demo data, not verified real-world records.
-- Do not rely on this prototype to choose urgent or emergency care.
-- It does not diagnose, triage, or recommend medical treatment.
-- Do not enter private medical details or sensitive personal information.
-- Before public launch, replace sample data with records verified directly with facilities or authoritative sources, add moderation and abuse protection, and test with people who use assistive technologies.
+- Search and filter illustrative facility profiles by area, service and access information.
+- Open facility details with clear warnings that every listing is unverified.
+- Submit an accessibility barrier report with basic input validation.
+- Receive a suggested report category using transparent keyword rules (not a live AI model).
+- Keep demo reports in the current browser using local storage.
+- Read guidance covering mobility, communication, language and information verification.
+- Run automated utility tests and a production build through GitHub Actions.
+
+## Important limitations and safety
+
+- Facility names, services, accessibility details and initial reports are illustrative demo content. They are **not confirmed real-world facility records**.
+- Reports are stored only in the browser that submitted them. There is no shared server, account system, moderation dashboard, or notification service yet.
+- Do not use this prototype to choose urgent or emergency care. Contact an appropriate local health service directly for real care.
+- AccessCare does not diagnose, triage, or recommend medical treatment.
+- Do not submit names, phone numbers, addresses, diagnoses, medical histories, or other private/sensitive information.
+- A missing accessibility detail does not mean a facility is inaccessible.
+- Before real-world use, the project needs verified facility data, consent-aware community reporting, moderation and abuse prevention, secure server-side storage, a privacy review, and testing with people who use assistive technologies.
 
 ## Run locally
+
 Requires Node.js 18 or newer.
 
 ```bash
@@ -27,12 +33,23 @@ npm install
 npm run dev
 ```
 
-Build for production:
+Run automated tests:
+
+```bash
+npm test
+```
+
+Create and preview a production build:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Stack
-React, Vite, Lucide React and CSS. Demo reports are stored in browser localStorage.
+## Technology
+
+React, Vite, Lucide React, CSS and Node.js built-in test runner.
+
+## Project status
+
+This repository contains a functional front-end MVP. It is not a production healthcare service and must not be represented as one.
