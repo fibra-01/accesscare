@@ -17,7 +17,7 @@ AccessCare combines:
 
 ## What is implemented in this repository
 - Responsive React interface.
-- Sample facility discovery, search and area filtering.
+- Clearly fictional sample facility discovery, search and area filtering.
 - Facility detail dialogs with visible unverified-data warnings.
 - Community report form with basic validation and suggested categories.
 - Browser-local demo report persistence.
