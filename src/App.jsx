@@ -3,10 +3,10 @@ import { categorizeReport, createReportId, readReports, validateReportText, writ
 import {HeartPulse,Accessibility,Activity,ArrowRight,Check,ChevronDown,ClipboardList,FileText,Filter,Globe2,MapPin,Plus,Search,ShieldCheck,Sparkles,Stethoscope,X} from 'lucide-react';
 
 const facilities=[
-{id:'f1',name:'Kigali Community Health Centre',area:'Kigali',type:'Health centre',services:['Primary care','Maternal health','Immunization'],access:['Step-free entrance','Accessible washroom']},
-{id:'f2',name:'Nyamirambo Medical Clinic',area:'Kigali',type:'Clinic',services:['Primary care','Pharmacy'],access:['Ground-floor reception']},
-{id:'f3',name:'Remera Family Health Centre',area:'Kigali',type:'Health centre',services:['Primary care','Child health','Laboratory'],access:['Clear wayfinding']},
-{id:'f4',name:'Huye District Health Point',area:'Huye',type:'Health centre',services:['Primary care','Maternal health'],access:['Ground-floor services']}
+{id:'f1',name:'Sample Health Centre 01 — Kigali',area:'Kigali',type:'Health centre',services:['Primary care','Maternal health','Immunization'],access:['Step-free entrance','Accessible washroom']},
+{id:'f2',name:'Sample Clinic 02 — Kigali',area:'Kigali',type:'Clinic',services:['Primary care','Pharmacy'],access:['Ground-floor reception']},
+{id:'f3',name:'Sample Health Centre 03 — Kigali',area:'Kigali',type:'Health centre',services:['Primary care','Child health','Laboratory'],access:['Clear wayfinding']},
+{id:'f4',name:'Sample Health Point 04 — Huye',area:'Huye',type:'Health centre',services:['Primary care','Maternal health'],access:['Ground-floor services']}
 ];
 const seed=[{id:'AC-1042',title:'Step-free access information is missing',facility:facilities[0].name,category:'Mobility access',status:'Review needed',date:'Today',detail:'The facility profile does not say whether the entrance is step-free. Please verify before publishing access information.'},{id:'AC-1041',title:'Request for clearer service-language information',facility:facilities[1].name,category:'Communication',status:'In progress',date:'Yesterday',detail:'Visitors would benefit from clear information about available language and communication support.'}];
 export default function App(){
